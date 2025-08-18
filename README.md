@@ -22,6 +22,9 @@ Untuk kamu yang ingin melihat demo terlebih dahulu:
 * Jika ingin menggunakan GIF, dapatkan Tenor API key di [developers.google.com/tenor](https://developers.google.com/tenor/guides/quickstart).
 * Untuk deployment, jalankan `npm run build:public`. Folder `public` adalah yang akan kamu upload.
 * Untuk backend self-hosting, lihat penjelasan di bawah, atau gunakan **trial API** secara gratis.
+* (Saat mengonfigurasi di Vercel:
+Build Command: isi dengan npm install && npm run build:public
+Output Directory: isi dengan public )
 
 > Undangan ini hanya menggunakan HTML, CSS, dan JavaScript biasa. NPM digunakan agar file JavaScript bisa langsung dieksekusi (bukan bertipe module lagi).
 
